@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "midia-digital",
+    "slug": "midia-digital",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/imgs/logo_app.png",
+    "scheme": "midiadigital",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/imgs/logo_app.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/imgs/logo_app.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/imgs/splash-logo.png",
+          "imageWidth": 280
+        }
+      ],
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permita o acesso às fotos para adicionar mídias.",
+          "cameraPermission": "Permita o acesso à câmera para capturar mídias.",
+          "microphonePermission": "Permita o acesso ao microfone para gravar vídeos."
+        }
+      ],
+      "expo-web-browser",
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
